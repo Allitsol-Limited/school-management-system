@@ -188,6 +188,9 @@ class StudentAttendanceController extends Controller
             ->orderBy('order', 'asc')
             ->pluck('name', 'id');
 
+        // Initialize sections as empty array - FIX FOR THE ERROR
+        $sections = [];
+
         //if its college then have to get those academic years
         if (AppHelper::getInstituteCategory() == 'college') {
             $academic_years = AcademicYear::where('status', '1')->orderBy('id', 'desc')->pluck('title', 'id');

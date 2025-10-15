@@ -6,13 +6,13 @@
 [![laravel](https://img.shields.io/badge/laravel-6.x-orange.svg?logo=laravel)](https://laravel.com)
 
 ```
-                       _____  _                    _   _____        _                    _ 
+                       _____  _                    _   _____        _                    _
                       / ____|| |                  | | / ____|      | |                  | |
                      | |     | |  ___   _   _   __| || (___    ___ | |__    ___    ___  | |
                      | |     | | / _ \ | | | | / _` | \___ \  / __|| '_ \  / _ \  / _ \ | |
                      | |____ | || (_) || |_| || (_| | ____) || (__ | | | || (_) || (_) || |
-                      \_____||_| \___/  \__,_| \__,_||_____/  \___||_| |_| \___/  \___/ |_|       
-```                                                                                                                               
+                      \_____||_| \___/  \__,_| \__,_||_____/  \___||_| |_| \___/  \___/ |_|
+```
 
 Another School Management System build with Laravel and PHP 7
 
@@ -20,16 +20,19 @@ Another School Management System build with Laravel and PHP 7
 
 ## Index
 
-- [Have a Query?](#have-a-query)
+- [CloudSchool](#cloudschool)
+- [:loudspeaker: **For Enterprise Edition(EE) checkout here**](#loudspeaker-for-enterprise-editionee-checkout-here)
+- [Index](#index)
+- [Have a query](#have-a-query)
 - [Demo](#demo)
-  - [Enterprise Edition (EE)](#enterprise-edition)
+  - [Enterprise Edition](#enterprise-edition)
 - [Features](#features)
 - [Installation](#installation)
   - [Installing dependencies](#installing-dependencies)
   - [Download and setup](#download-and-setup)
   - [Use the app](#use-the-app)
 - [Documentation](#documentation)
-- [Changelog/Timeline](#timeline)
+- [Timeline](#timeline)
 - [Screenshot](#screenshot)
 - [Contributing](#contributing)
   - [To-do](#to-do)
@@ -159,9 +162,9 @@ Another School Management System build with Laravel and PHP 7
   $ composer install
   ```
 - Setup application
- - Setup application 
 - Setup application
- - Setup application 
+- Setup application
+- Setup application
 - Setup application
 
   - Method 1: By one command
@@ -219,6 +222,10 @@ Another School Management System build with Laravel and PHP 7
   | ---------- | :------- |
   | superadmin | super99  |
   | admin      | demo123  |
+
+  joenpp
+  kwamebaff -student -password
+  hannahbissiw
 
 ## Documentation
 
@@ -292,3 +299,4 @@ All Frameworks and libraries are distributed with it's own license.
 not remove application footer information text**
 
 **Why AGPL? [Read Here](https://www.gnu.org/licenses/why-affero-gpl.html)**
+brew-php-switcher 7.4
